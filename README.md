@@ -1,44 +1,85 @@
-# -Alekhya-Pasam
-Alekhya Pasam — Business Analyst | BI Engineer | Data Analyst
+🌟 Alekhya Pasam
+Business Analyst | BI Engineer | Data Analyst
 
-Hi! I’m Alekhya Pasam, a Business Analyst & BI Engineer skilled in
-SQL • Python • Power BI • Tableau • Snowflake • SAP IS-U • ETL Pipelines • Data Analytics
+🔹 Skilled in SQL, Python, Power BI, Tableau, ETL, Machine Learning
+🔹 Experienced in data modeling, dashboard creation, automation, and business analytics
+🔹 Passionate about solving problems and turning raw data into insights
 
-I enjoy transforming raw data into clear insights, dashboards, and automation that drive real business impact.
+🚀 Featured Portfolio Projects
+🔹 Machine Learning Project — Logistic Regression
 
-🚀 Skills
+Feature Scaling (StandardScaler)
 
-Languages: Python, SQL
+Model Training & Evaluation
 
-BI Tools: Power BI, Tableau
+Confusion Matrix
 
-Databases: Snowflake, BigQuery, SQL Server
+Saved Model & Scaler
 
-Cloud: Azure, AWS
+Visualizations (scatter plot, matrix)
 
-Data Engineering: ETL pipelines, Data cleaning, APIs
+📂 Folder: machine-learning-project/
 
-Other: Jira, Agile/Scrum, SAP IS-U
+🔹 SQL Project — Employee Analytics
 
-📘 Featured Projects
-🔹 Python Data Analytics Project
+SQLite Database
 
-→ End-to-end analysis with Pandas, charts, and insights.
+Employee Table
 
-🔹 SQL Project
+Advanced SQL Queries
 
-→ Database creation + joins + window functions + analytics queries.
+Python SQL Integration
 
-🔹 BI Dashboard
+Summary reporting
 
-→ Power BI / Tableau dashboards with DAX, KPIs, and filters.
+📂 Folder: sql-project/
 
-🔹 Machine Learning Starter Model
+🔹 Power BI Dashboard — Sales Analytics
 
-→ Simple classification/regression model with sklearn.
+Sales & Profit Trends
+
+KPI Metrics
+
+Interactive Charts
+
+Data Modeling
+
+📂 Folder: powerbi-dashboard/
+📌 (dashboard.pbix will be uploaded later)
+
+🔹 Data Analytics Project — Pandas & Charts
+
+CSV Data Cleaning
+
+Summary Statistics
+
+Age Distribution Chart
+
+Salary Bar Graph
+
+📂 Folder: data-analytics-project/
+
+🛠️ Skills
+
+Languages:
+Python, SQL
+
+Tools:
+Power BI, Tableau, Excel, Jupyter Notebook
+
+Databases:
+SQLite, Snowflake, BigQuery
+
+Libraries:
+Pandas, NumPy, Scikit-Learn, Matplotlib
+
+Other:
+ETL pipelines, Data Modeling, Agile/Scrum
 
 📬 Connect With Me
 
-LinkedIn: https://www.linkedin.com/in/alekhya-pasam-057812207/
+🔗 LinkedIn:
+https://www.linkedin.com/in/alekhya-pasam-
 
-Email: alekhyanaidupasam@gmail.com
+📧 Email:
+alekhyanaidupasam@gmail.com
